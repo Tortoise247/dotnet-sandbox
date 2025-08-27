@@ -1,0 +1,26 @@
+@page "/questions"
+@inject QaManagement.Data.AppDbContext Db
+
+<h3>質問一覧</h3>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>タイトル</th>
+            <th>提出者</th>
+            <th>ステータス</th>
+            <th>作成日</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var q in Db.Questions.ToList())
+        {
+            <tr>
+                <td>@q.Title</td>
+                <td>@q.SubmitterName</td>
+                <td>@q.Status</td>
+                <td>@q.CreatedAt.ToShortDateString()</td>
+            </tr>
+        }
+    </tbody>
+</table>

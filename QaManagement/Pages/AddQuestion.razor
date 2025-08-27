@@ -1,0 +1,30 @@
+@page "/add-question"
+@inject QaManagement.Data.AppDbContext Db
+@using QaManagement.Data
+
+<h3>質問登録</h3>
+
+<div>
+    <label>提出者</label>
+    <input @bind="question.SubmitterName" />
+</div>
+<div>
+    <label>タイトル</label>
+    <input @bind="question.Title" />
+</div>
+<div>
+    <label>詳細</label>
+    <textarea @bind="question.Description"></textarea>
+</div>
+<button @onclick="Save">登録</button>
+
+@code {
+    Question question = new Question { Status = "未対応", CreatedAt = DateTime.Now, UpdatedAt = DateTime.Now };
+
+    void Save()
+    {
+        Db.Questions.Add(question);
+        Db.SaveChanges();
+        question = new Question { Status = "未対応", CreatedAt = DateTime.Now, UpdatedAt = DateTime.Now }; // フォームリセット
+    }
+}

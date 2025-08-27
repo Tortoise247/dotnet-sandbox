@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QaManagement", "QaManagement\QaManagement.csproj", "{1F5DC44E-3E6A-026B-235F-FCE5BAE7DCCA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F5DC44E-3E6A-026B-235F-FCE5BAE7DCCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F5DC44E-3E6A-026B-235F-FCE5BAE7DCCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F5DC44E-3E6A-026B-235F-FCE5BAE7DCCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F5DC44E-3E6A-026B-235F-FCE5BAE7DCCA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0163DEE9-3F03-4D1D-A285-11AB3CB3A94A}
+	EndGlobalSection
+EndGlobal
